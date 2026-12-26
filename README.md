@@ -1,6 +1,6 @@
-Baja Dashboard PCB (Summer 2026 to Present)
-Objective: STM32 based dashboard, connected to tft display, button controlled, CAN communication, USB debugging
-Skills and tools: Altium, soldering, testing, C++ firmware
+Baja Dashboard PCB (Summer 2026 to Present)  
+Objective: STM32 based dashboard, connected to tft display, button controlled, CAN communication, USB debugging  
+Skills and tools: Altium, soldering, testing, C++ firmware  
 <img width="1916" height="958" alt="Screenshot 2026-12-24 201736" src="https://github.com/user-attachments/assets/cb7d4c8b-14ab-4c7d-955b-c32cb3c5b18f" />
 <img width="1914" height="975" alt="Screenshot 2026-12-24 201839" src="https://github.com/user-attachments/assets/af62f496-5171-4dd8-981e-a7dc05cb5f76" />
 <img width="1914" height="975" alt="Screenshot 2026-12-24 201839" src="https://github.com/user-attachments/assets/e7603293-74a3-46f7-b4cb-55216639ff30" />
