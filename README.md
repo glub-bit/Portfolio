@@ -3,8 +3,8 @@ Objective: STM32 based dashboard, connected to tft display, button controlled, C
 Skills and tools: Altium, soldering, testing, C++ firmware  
 <img width="1916" height="958" alt="Screenshot 2026-12-24 201736" src="https://github.com/user-attachments/assets/cb7d4c8b-14ab-4c7d-955b-c32cb3c5b18f" />
 <img width="1914" height="975" alt="Screenshot 2026-12-24 201839" src="https://github.com/user-attachments/assets/af62f496-5171-4dd8-981e-a7dc05cb5f76" />
-<img width="1914" height="975" alt="Screenshot 2026-12-24 201839" src="https://github.com/user-attachments/assets/e7603293-74a3-46f7-b4cb-55216639ff30" />
-  
+<img width="1916" height="980" alt="Screenshot 2026-12-25 165654" src="https://github.com/user-attachments/assets/246f3a70-f186-4c8b-bc22-54094fa0fe09" />
+
     
 Modified Ender 3v3 SE (Summer 2025 to Spring 2026):  
 Objective: Faster print speeds and acceleration, Higher quality, Remote accessibility, more customizability  
@@ -15,8 +15,8 @@ Running on klipper on a chromebook
 <img width="614" height="458" alt="Screenshot 2026-12-24 203804" src="https://github.com/user-attachments/assets/975b850a-bead-4f5c-ac51-b60d1ac879e3" />
   
   
-Ortholinear split keyboard(Spring 2026 to Summer 2026):
-Objective: Ergonomic, working split keyboard, compatible with choc v2 switches, under $50 total cost
+Ortholinear split keyboard (Spring 2026 to Summer 2026):  
+Objective: Ergonomic, working split keyboard, compatible with choc v2 switches, under $50 total cost  
 Skills and tools: KiCAD, Onshape, Python  
   Schematic:  
   <img width="740" height="655" alt="Screenshot 2026-12-24 203856" src="https://github.com/user-attachments/assets/c2f9c1d4-e1ab-431c-a96e-4956427364cd" />  
